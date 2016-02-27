@@ -1,3 +1,4 @@
 - Monitor file system activity with inotify: http://www.ibm.com/developerworks/linux/library/l-ubuntu-inotify/index.html
 - Kernel Korner - Intro to inotify: http://www.linuxjournal.com/article/8478?page=0,0
 - Linux Daemon Writing HOWTO: http://www.netzmafia.de/skripten/unix/linux-daemon-howto.html
+- Interacting with Application while it's running in C: http://stackoverflow.com/questions/6038093/interacting-with-application-while-its-running-in-c
