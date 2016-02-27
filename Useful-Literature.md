@@ -1,0 +1,2 @@
+- Monitor file system activity with inotify: http://www.ibm.com/developerworks/linux/library/l-ubuntu-inotify/index.html
+- Kernel Korner - Intro to inotify: http://www.linuxjournal.com/article/8478?page=0,0
