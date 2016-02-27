@@ -2,3 +2,4 @@
 - Kernel Korner - Intro to inotify: http://www.linuxjournal.com/article/8478?page=0,0
 - Linux Daemon Writing HOWTO: http://www.netzmafia.de/skripten/unix/linux-daemon-howto.html
 - Interacting with Application while it's running in C: http://stackoverflow.com/questions/6038093/interacting-with-application-while-its-running-in-c
+- Show the command line of a process that use a specific port (ubuntu): http://www.commandlinefu.com/commands/view/4545/show-the-command-line-of-a-process-that-use-a-specific-port-ubuntu
